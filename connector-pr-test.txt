@@ -1,0 +1,2 @@
+Temporary file for the GitHub connector pull-request retrieval test.
+This PR is intentionally not merged; remove this file by closing the PR without merging.
